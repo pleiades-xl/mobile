@@ -1,5 +1,7 @@
 package build.raft.app
 
+import build.raft.app.shell.raftSideColumnControls
+import build.raft.app.shell.raftSideColumnBackAction
 import build.raft.app.thread.ThreadTaskHaptics
 import build.raft.designsystem.haptics.rememberRaftHaptics
 import androidx.compose.foundation.background

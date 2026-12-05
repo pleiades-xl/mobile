@@ -1,5 +1,6 @@
 package build.raft.app.thread
 
+import build.raft.app.RaftThreadSurfaceKind
 import build.raft.app.settings.RaftDataExportLinkInbox
 import build.raft.app.RaftSendPromptLinkInbox
 import build.raft.app.data.ArtifactLinkTarget
