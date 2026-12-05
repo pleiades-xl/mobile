@@ -16,8 +16,9 @@ import platform.Foundation.NSLocale
 import platform.Foundation.countryCode
 import platform.Foundation.currentLocale
 
-@RaftCoreInternalApi actual fun raftPlatformInstallChannelUpdates(): RaftInstallChannelUpdates? =
-    if (raftIsTestFlightInstall()) RaftTestFlightInstallChannel else RaftAppStoreInstallChannel
+// Self-build: anyRaft's TestFlight builds are not Raft's, whose TestFlight channel would always offer
+// its own newer build; the App Store lookup finds no listing for this bundle and stays quiet.
+@RaftCoreInternalApi actual fun raftPlatformInstallChannelUpdates(): RaftInstallChannelUpdates? = RaftAppStoreInstallChannel
 
 @RaftCoreInternalApi actual fun raftPlatformEarlyAccessGuide(): RaftEarlyAccessPlatformGuide? =
     RaftEarlyAccessPlatformGuide(
