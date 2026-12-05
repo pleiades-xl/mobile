@@ -1,5 +1,10 @@
 package build.raft.app.settings
 
+import build.raft.app.shell.raftNativeTabBarBridge
+import build.raft.app.shell.raftSideColumnLucideAction
+import build.raft.app.thread.RaftMessageLinkIngress
+import build.raft.app.RaftWideHandoff
+import build.raft.app.shell.LocalRaftSideColumnPosture
 import build.raft.app.thread.ThreadTaskHaptics
 import build.raft.designsystem.haptics.rememberRaftHaptics
 import androidx.compose.runtime.MutableState

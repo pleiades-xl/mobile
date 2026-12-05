@@ -1,5 +1,7 @@
 package build.raft.app.members
 
+import build.raft.app.shell.raftSideColumnControls
+import build.raft.app.shell.raftSideColumnBackAction
 import build.raft.designsystem.components.raftSlot
 import build.raft.designsystem.components.LocalRaftPaneGridHeadTabs
 import build.raft.designsystem.components.raftSafeAreaHorizontalPadding
